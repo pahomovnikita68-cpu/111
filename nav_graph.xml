@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/listFragment">
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="ru.bmz.zayavki.ui.list.RequestListFragment"
+        android:label="Заявки" />
+    <fragment
+        android:id="@+id/formFragment"
+        android:name="ru.bmz.zayavki.ui.form.RequestFormFragment"
+        android:label="Новая заявка" />
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="ru.bmz.zayavki.ui.detail.RequestDetailFragment"
+        android:label="Заявка">
+        <argument
+            android:name="requestId"
+            app:argType="long" />
+    </fragment>
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="ru.bmz.zayavki.ui.stats.StatsFragment"
+        android:label="Статистика" />
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="ru.bmz.zayavki.ui.settings.SettingsFragment"
+        android:label="Настройки" />
+</navigation>

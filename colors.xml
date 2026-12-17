@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1565C0</color>
+    <color name="prio_low">#2E7D32</color>
+    <color name="prio_mid">#EF6C00</color>
+    <color name="prio_high">#C62828</color>
+</resources>
